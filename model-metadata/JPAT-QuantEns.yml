@@ -1,0 +1,21 @@
+team_name: "JPAT"
+team_abbr: "JPAT"
+model_name: "LightGBM and neural-network quantile ensemble"
+model_abbr: "QuantEns"
+model_version: "1.0"
+model_contributors: [
+  {
+    "name": "Juhong Park",
+    "affiliation": "Massachusetts Institute of Technology",
+    "email": "juhongp@mit.edu",
+    "orcid": "0000-0002-7554-0891"
+  }
+]
+website_url: "https://github.com/JuhongPark"
+license: "CC-BY-4.0"
+designated_model: true
+data_inputs: "Public Health Ontario weekly bed occupancy and hospital admissions for COVID-19, influenza and RSV in Ontario and its six regions, and Ontario percent positivity from the RVDSS hub."
+methods: "Two LightGBM and neural-network ensembles forecast weekly bed occupancy. The model averages their count quantiles with equal weight and rounds to whole beds."
+methods_long: "Models are refit at the forecast origin on historical weekly occupancy pooled across the three viruses and seven locations. Both ensembles predict changes in log-transformed bed counts at four horizons using lagged occupancy, trend, volatility, seasonality, and Ontario-wide signals. The first ensemble combines a LightGBM quantile regressor and a quantile neural network with Ontario percent positivity. The second ensemble uses tuned LightGBM and neural networks trained with three random seeds. It incorporates PHO admissions alongside RVDSS positivity. For influenza forecasts issued in October through December, the second ensemble also gives half its weight to models using occupancy features alone. Each ensemble estimates seven marginal quantiles. For each virus, location and horizon, matching count quantiles from the two ensembles are averaged and rounded to the nearest whole bed. Regional models share province-wide predictors. The quantile regressions describe uncertainty for each location. The modeling code was developed with AI assistance."
+ensemble_of_models: true
+ensemble_of_hub_models: false
