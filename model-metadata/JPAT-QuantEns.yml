@@ -1,0 +1,21 @@
+team_name: "JPAT"
+team_abbr: "JPAT"
+model_name: "LightGBM and neural-network quantile ensemble"
+model_abbr: "QuantEns"
+model_version: "1.0"
+model_contributors: [
+  {
+    "name": "Juhong Park",
+    "affiliation": "Massachusetts Institute of Technology",
+    "email": "juhongp@mit.edu",
+    "orcid": "0000-0002-7554-0891"
+  }
+]
+website_url: "https://github.com/JuhongPark"
+license: "CC-BY-4.0"
+designated_model: true
+data_inputs: "Public Health Ontario weekly bed occupancy and hospital admissions for COVID-19, influenza and RSV in Ontario and its six regions, and Ontario percent positivity from the RVDSS hub."
+methods: "Three ensembles forecast bed occupancy from occupancy, positivity and admissions. A pooled regression adjusts the lower end of four-week influenza forecasts when admissions fall."
+methods_long: "Models are refit at the weekly forecast origin on historical occupancy pooled across the three viruses and seven locations. LightGBM quantile regressions and feed-forward quantile neural networks predict log-scale changes using lagged occupancy, seasonality, Ontario-wide signals and test positivity. A second ensemble adds PHO admissions and blends in occupancy-only forecasts for influenza in October through December. The third ensemble uses the current and two-week pooled admissions-to-occupancy ratios and changes in those ratios. Regional ratios use health units reporting both measures. The two admissions ensembles use three neural-network seeds. The first two ensembles' corresponding count quantiles are averaged and rounded to whole beds. Those quantiles are then averaged with the third ensemble's count quantiles and rounded again. When local influenza admissions fall, a ridge regression fitted to observed four-week occupancy changes receives 25 percent weight for the three lowest horizon-3 quantiles if it lowers them. The modeling code was developed with AI assistance."
+ensemble_of_models: true
+ensemble_of_hub_models: false
