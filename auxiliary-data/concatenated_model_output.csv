@@ -136692,6 +136692,754 @@ West,2025-08-30,2025-08-30,wk inc flu hosp,0,quantile,0.5,0,AI4Casting_Hub-RF_Qu
 West,2025-08-30,2025-08-30,wk inc flu hosp,0,quantile,0.75,1,AI4Casting_Hub-RF_Quantile_AR
 West,2025-08-30,2025-08-30,wk inc flu hosp,0,quantile,0.9,2,AI4Casting_Hub-RF_Quantile_AR
 West,2025-08-30,2025-08-30,wk inc flu hosp,0,quantile,0.975,7,AI4Casting_Hub-RF_Quantile_AR
+Central,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.025,25,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.1,44,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.25,66,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.5,85,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.75,107,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.9,135,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.975,215,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.025,5,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.1,16,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.25,36,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.5,62,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.75,92,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.9,120,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.975,198,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.1,1,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.25,4,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.5,8,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.75,14,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.9,19,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.975,34,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.025,14,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.1,23,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.25,37,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.5,54,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.75,72,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.9,97,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.975,165,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.025,3,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.1,10,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.25,22,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.5,43,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.75,66,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.9,86,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.975,147,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.25,1,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.5,6,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.75,11,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.9,17,AI4Casting_Hub-Simple_Ens
+East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.975,33,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.1,1,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.25,3,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.5,18,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.75,36,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.9,62,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.975,146,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.1,3,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.25,7,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.5,16,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.75,27,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.9,36,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.975,73,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.25,1,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.5,5,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.75,9,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.9,13,AI4Casting_Hub-Simple_Ens
+North East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.975,26,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.1,1,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.25,1,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.5,9,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.75,21,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.9,37,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.975,92,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.5,8,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.75,18,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.9,24,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.975,65,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.25,1,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.5,4,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.75,8,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.9,12,AI4Casting_Hub-Simple_Ens
+North West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.975,25,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.025,92,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.1,158,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.25,193,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.5,228,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.75,266,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.9,313,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.975,441,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.025,29,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.1,69,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.25,120,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.5,181,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.75,259,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.9,350,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.975,553,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.025,1,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.1,4,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.25,10,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.5,20,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.75,34,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.9,50,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.975,88,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.025,19,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.1,29,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.25,47,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.5,65,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.75,85,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.9,111,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.975,189,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.025,7,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.1,25,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.25,42,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.5,64,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.75,89,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.9,113,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.975,177,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.25,1,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.5,5,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.75,11,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.9,17,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.975,32,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.025,9,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.1,15,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.25,27,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.5,42,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.75,60,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.9,84,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.975,154,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.025,8,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.1,30,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.25,42,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.5,62,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.75,87,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.9,113,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.975,181,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.25,1,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.5,5,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.75,12,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.9,20,AI4Casting_Hub-Simple_Ens
+West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.975,42,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.025,25,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.1,45,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.25,62,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.5,78,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.75,94,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.9,118,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.975,182,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.025,6,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.1,18,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.25,37,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.5,59,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.75,82,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.9,106,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.975,168,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.1,1,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.25,3,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.5,6,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.75,11,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.9,15,AI4Casting_Hub-Simple_Ens
+Central,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.975,26,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.025,16,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.1,24,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.25,37,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.5,50,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.75,64,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.9,84,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.975,139,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.025,4,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.1,13,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.25,25,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.5,42,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.75,60,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.9,77,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.975,129,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.25,1,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.5,4,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.75,8,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.9,13,AI4Casting_Hub-Simple_Ens
+East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.975,27,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.1,1,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.25,3,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.5,15,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.75,28,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.9,50,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.975,116,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.1,3,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.25,6,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.5,14,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.75,22,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.9,30,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.975,62,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.5,4,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.75,7,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.9,10,AI4Casting_Hub-Simple_Ens
+North East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.975,21,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.25,1,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.5,7,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.75,16,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.9,29,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.975,71,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.5,6,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.75,13,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.9,18,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.975,54,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.5,3,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.75,6,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.9,9,AI4Casting_Hub-Simple_Ens
+North West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.975,19,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.025,102,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.1,164,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.25,192,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.5,220,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.75,247,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.9,286,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.975,393,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.025,45,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.1,79,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.25,132,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.5,178,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.75,234,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.9,303,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.975,474,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.1,5,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.25,9,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.5,15,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.75,23,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.9,35,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.975,64,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.025,19,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.1,31,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.25,48,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.5,62,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.75,76,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.9,98,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.975,160,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.025,8,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.1,26,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.25,42,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.5,60,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.75,79,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.9,101,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.975,153,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.25,1,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.5,4,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.75,8,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.9,12,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.975,25,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.025,10,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.1,16,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.25,27,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.5,39,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.75,52,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.9,71,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.975,127,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.025,8,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.1,30,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.25,39,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.5,53,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.75,71,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.9,89,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.975,145,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.5,3,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.75,8,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.9,14,AI4Casting_Hub-Simple_Ens
+West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.975,30,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.025,28,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.1,47,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.25,61,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.5,72,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.75,84,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.9,103,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.975,150,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.025,7,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.1,22,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.25,37,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.5,52,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.75,70,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.9,88,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.975,138,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.1,1,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.25,3,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.5,5,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.75,9,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.9,12,AI4Casting_Hub-Simple_Ens
+Central,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.975,20,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.025,17,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.1,25,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.25,37,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.5,47,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.75,58,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.9,73,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.975,114,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.025,5,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.1,16,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.25,28,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.5,40,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.75,54,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.9,70,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.975,109,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.25,1,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.5,3,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.75,7,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.9,10,AI4Casting_Hub-Simple_Ens
+East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.975,20,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.025,1,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.1,2,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.25,3,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.5,11,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.75,21,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.9,37,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.975,82,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.1,3,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.25,6,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.5,11,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.75,18,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.9,25,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.975,48,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.5,2,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.75,4,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.9,7,AI4Casting_Hub-Simple_Ens
+North East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.975,15,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.25,1,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.5,5,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.75,11,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.9,21,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.975,50,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.5,3,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.75,8,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.9,13,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.975,37,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.5,2,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.75,4,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.9,6,AI4Casting_Hub-Simple_Ens
+North West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.975,14,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.025,121,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.1,169,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.25,191,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.5,211,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.75,233,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.9,264,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.975,348,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.025,62,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.1,104,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.25,139,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.5,174,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.75,213,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.9,266,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.975,398,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.1,4,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.25,8,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.5,11,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.75,17,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.9,25,AI4Casting_Hub-Simple_Ens
+Ontario,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.975,46,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.025,20,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.1,35,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.25,48,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.5,59,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.75,70,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.9,86,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.975,135,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.025,11,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.1,33,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.25,44,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.5,56,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.75,71,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.9,86,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.975,127,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.25,1,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.5,3,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.75,6,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.9,9,AI4Casting_Hub-Simple_Ens
+Toronto,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.975,18,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.025,11,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.1,16,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.25,25,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.5,34,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.75,43,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.9,58,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.975,100,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.025,12,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.1,31,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.25,38,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.5,48,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.75,60,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.9,74,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.975,114,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.5,2,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.75,5,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.9,8,AI4Casting_Hub-Simple_Ens
+West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.975,22,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,34,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,52,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,61,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,68,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,76,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,87,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,117,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,14,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,29,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,37,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,45,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,55,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,65,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,95,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,1,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,2,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,4,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,7,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,8,AI4Casting_Hub-Simple_Ens
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,14,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,19,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,30,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,38,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,45,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,52,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,61,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,87,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,10,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,24,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,32,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,40,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,49,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,59,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,84,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,2,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,4,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,7,AI4Casting_Hub-Simple_Ens
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,13,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,2,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,2,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,4,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,9,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,14,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,23,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,47,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,3,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,6,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,9,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,13,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,17,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,33,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,1,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,2,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,4,AI4Casting_Hub-Simple_Ens
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,9,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,1,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,1,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,4,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,7,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,13,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,28,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,1,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,4,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,6,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,20,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,1,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,2,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,4,AI4Casting_Hub-Simple_Ens
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,9,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,148,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,176,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,191,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,202,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,215,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,232,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,296,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,97,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,132,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,151,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,170,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,193,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,220,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,296,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,1,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,5,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,7,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,9,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,12,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,17,AI4Casting_Hub-Simple_Ens
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,33,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,23,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,40,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,48,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,54,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,61,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,71,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,102,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,26,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,41,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,47,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,54,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,63,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,73,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,98,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,2,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,4,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,6,AI4Casting_Hub-Simple_Ens
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,13,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,12,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,18,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,25,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,31,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,36,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,45,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,71,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,19,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,32,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,36,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,43,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,49,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,58,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,82,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,0,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,1,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,3,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,5,AI4Casting_Hub-Simple_Ens
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,15,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-10-17,0,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-10-24,0,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-10-31,0,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-07,0,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-14,0,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-21,0.00783333333333333,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-28,0.00983333333333333,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-05,0.015,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-12,0.02383333333333333,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-19,0.04916666666666666,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-26,0.0945,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-02,0.15983333333333333,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-09,0.11383333333333334,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-16,0.06533333333333334,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-23,0.0535,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-30,0.079,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-06,0.10433333333333332,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-13,0.07916666666666666,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-20,0.03816666666666667,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-27,0.02516666666666666,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-06,0.02116666666666666,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-13,0.01616666666666666,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-20,0.01383333333333333,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-27,0.01016666666666666,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-03,0.006,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-10,0.00566666666666666,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-17,0.00366666666666666,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-24,0.00149999999999999,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-01,0.002,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-08,3.333333333333333e-4,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-15,3.333333333333333e-4,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-22,3.333333333333333e-4,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-29,3.333333333333333e-4,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.025,230,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.1,354,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.25,495,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.5,614,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.75,755,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.9,1112,AI4Casting_Hub-Simple_Ens
+Ontario,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.975,1779,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-10-17,0,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-10-24,0,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-10-31,0,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-07,0,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-14,0,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-21,0.02616666666666666,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-28,0.02116666666666666,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-05,0.027,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-12,0.03083333333333333,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-19,0.042,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-26,0.0635,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-02,0.12083333333333332,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-09,0.11716666666666668,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-16,0.082,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-23,0.0615,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-30,0.07316666666666667,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-06,0.10016666666666668,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-13,0.07466666666666666,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-20,0.0415,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-27,0.02499999999999999,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-06,0.0185,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-13,0.0165,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-20,0.01683333333333333,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-27,0.0115,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-03,0.0085,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-10,0.00616666666666666,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-17,0.0055,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-24,0.0035,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-01,0.00283333333333333,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-08,0.0015,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-15,6.666666666666666e-4,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-22,1.6666666666666666e-4,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-29,0.00116666666666666,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.025,55,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.1,80,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.25,134,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.5,186,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.75,296,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.9,448,AI4Casting_Hub-Simple_Ens
+Central,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.975,746,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-10-17,0,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-10-24,0,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-10-31,0,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-07,0.048,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-14,0,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-21,0,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-28,0.03866666666666667,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-05,0.03183333333333333,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-12,0.0395,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-19,0.04416666666666667,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-26,0.06916666666666667,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-02,0.105,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-09,0.114,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-16,0.07866666666666666,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-23,0.04333333333333333,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-30,0.04416666666666667,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-06,0.07300000000000001,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-13,0.09533333333333334,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-20,0.07116666666666667,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-27,0.03216666666666667,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-06,0.01666666666666666,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-13,0.01783333333333333,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-20,0.01283333333333333,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-27,0.009,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-03,0.00583333333333333,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-10,0.005,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-17,0.00216666666666666,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-24,0.001,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-01,0.001,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-08,1.6666666666666666e-4,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-15,3.333333333333333e-4,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-22,0,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-29,0,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.025,31,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.1,44,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.25,66,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.5,100,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.75,160,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.9,240,AI4Casting_Hub-Simple_Ens
+East,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.975,389,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-10-17,0,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-10-24,0,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-10-31,0.037,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-07,0,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-14,0,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-21,0,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-11-28,0.02916666666666666,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-05,0.0315,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-12,0.0475,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-19,0.06216666666666667,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2026-12-26,0.1,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-02,0.129,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-09,0.10566666666666666,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-16,0.09716666666666668,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-23,0.10116666666666668,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-01-30,0.07916666666666666,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-06,0.04583333333333334,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-13,0.0305,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-20,0.0265,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-02-27,0.01766666666666666,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-06,0.016,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-13,0.01249999999999999,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-20,0.01183333333333333,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-03-27,0.00666666666666666,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-03,0.003,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-10,0.00316666666666666,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-17,0.0025,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-04-24,0.00133333333333333,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-01,0.001,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-08,8.333333333333334e-4,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-15,8.333333333333334e-4,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-22,0,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak week inc flu hosp,NA,pmf,2027-05-29,3.333333333333333e-4,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.025,45,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.1,63,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.25,94,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.5,111,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.75,176,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.9,264,AI4Casting_Hub-Simple_Ens
+Toronto,NA,2026-11-28,peak inc flu hosp,NA,quantile,0.975,463,AI4Casting_Hub-Simple_Ens
 Central,2026-12-12,2026-11-21,wk inc covid hosp,3,quantile,0.025,17,AI4Casting_Hub-Simple_Ens
 Central,2026-12-12,2026-11-21,wk inc covid hosp,3,quantile,0.1,32,AI4Casting_Hub-Simple_Ens
 Central,2026-12-12,2026-11-21,wk inc covid hosp,3,quantile,0.25,49,AI4Casting_Hub-Simple_Ens
@@ -138188,6 +138936,594 @@ Toronto,NA,2026-11-14,peak inc flu hosp,NA,quantile,0.5,126,AI4Casting_Hub-Simpl
 Toronto,NA,2026-11-14,peak inc flu hosp,NA,quantile,0.75,194,AI4Casting_Hub-Simple_Ens
 Toronto,NA,2026-11-14,peak inc flu hosp,NA,quantile,0.9,289,AI4Casting_Hub-Simple_Ens
 Toronto,NA,2026-11-14,peak inc flu hosp,NA,quantile,0.975,449,AI4Casting_Hub-Simple_Ens
+Central,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.025,37,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.1,48,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.25,58,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.5,72,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.75,88,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.9,107,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.975,150,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.025,8,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.1,16,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.25,42,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.5,75,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.75,112,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.9,150,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.975,234,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.1,2,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.25,5,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.5,8,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.75,14,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.9,19,AI4Casting_Hub-Team_Ens
+Central,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.975,30,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.025,22,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.1,32,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.25,39,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.5,48,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.75,60,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.9,74,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.975,99,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.025,5,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.1,9,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.25,23,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.5,47,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.75,74,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.9,102,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.975,159,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.1,1,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.25,2,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.5,6,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.75,11,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.9,16,AI4Casting_Hub-Team_Ens
+East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.975,29,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.025,1,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.1,3,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.25,5,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.5,8,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.75,13,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.9,20,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.975,33,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.1,4,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.25,6,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.5,12,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.75,22,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.9,32,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.975,52,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.25,0,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.5,2,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.75,4,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.9,6,AI4Casting_Hub-Team_Ens
+North East,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.975,10,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.1,1,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.25,2,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.5,3,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.75,5,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.9,7,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.975,11,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.25,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.5,3,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.75,7,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.9,14,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.975,28,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.25,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.5,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.75,2,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.9,3,AI4Casting_Hub-Team_Ens
+North West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.975,7,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.025,124,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.1,164,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.25,193,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.5,230,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.75,273,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.9,320,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.975,435,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.025,40,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.1,65,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.25,138,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.5,222,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.75,331,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.9,465,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.975,735,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.025,1,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.1,7,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.25,14,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.5,26,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.75,42,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.9,64,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.975,110,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.025,29,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.1,39,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.25,47,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.5,58,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.75,71,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.9,88,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.975,128,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.025,11,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.1,19,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.25,42,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.5,67,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.75,98,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.9,130,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.975,191,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.1,1,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.25,2,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.5,6,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.75,11,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.9,17,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.975,29,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.025,14,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.1,23,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.25,29,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.5,37,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.75,48,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.9,60,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc covid hosp,3,quantile,0.975,88,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.025,9,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.1,21,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.25,37,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.5,59,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.75,89,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.9,125,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc flu hosp,3,quantile,0.975,193,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.25,2,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.5,6,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.75,13,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.9,23,AI4Casting_Hub-Team_Ens
+West,2026-12-19,2026-11-28,wk inc rsv hosp,3,quantile,0.975,44,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.025,38,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.1,49,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.25,58,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.5,70,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.75,82,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.9,100,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.975,135,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.025,10,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.1,16,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.25,43,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.5,70,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.75,99,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.9,132,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.975,196,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.1,2,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.25,4,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.5,6,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.75,10,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.9,15,AI4Casting_Hub-Team_Ens
+Central,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.975,22,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.025,24,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.1,33,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.25,40,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.5,48,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.75,58,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.9,69,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.975,92,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.025,7,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.1,12,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.25,27,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.5,46,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.75,67,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.9,90,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.975,140,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.1,1,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.25,2,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.5,4,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.75,8,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.9,13,AI4Casting_Hub-Team_Ens
+East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.975,25,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.025,1,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.1,3,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.25,5,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.5,8,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.75,13,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.9,18,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.975,30,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.1,3,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.25,6,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.5,11,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.75,18,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.9,27,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.975,46,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.25,0,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.5,1,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.75,3,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.9,5,AI4Casting_Hub-Team_Ens
+North East,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.975,8,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.1,1,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.25,2,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.5,3,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.75,5,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.9,6,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.975,10,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.25,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.5,2,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.75,5,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.9,10,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.975,23,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.25,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.5,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.75,1,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.9,3,AI4Casting_Hub-Team_Ens
+North West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.975,5,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.025,134,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.1,168,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.25,192,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.5,222,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.75,251,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.9,292,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.975,391,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.025,47,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.1,69,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.25,145,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.5,210,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.75,288,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.9,388,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.975,616,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.025,1,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.1,7,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.25,12,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.5,18,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.75,28,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.9,44,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.975,78,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.025,28,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.1,39,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.25,46,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.5,56,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.75,65,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.9,79,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.975,113,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.025,12,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.1,23,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.25,45,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.5,66,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.75,89,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.9,118,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.975,169,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.1,1,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.25,2,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.5,4,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.75,8,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.9,12,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.975,22,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.025,15,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.1,23,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.25,29,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.5,36,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.75,44,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.9,53,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc covid hosp,2,quantile,0.975,78,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.025,9,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.1,24,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.25,35,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.5,50,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.75,71,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.9,96,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc flu hosp,2,quantile,0.975,151,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.25,1,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.5,3,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.75,7,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.9,14,AI4Casting_Hub-Team_Ens
+West,2026-12-12,2026-11-28,wk inc rsv hosp,2,quantile,0.975,29,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.025,42,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.1,51,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.25,58,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.5,67,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.75,78,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.9,93,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.975,121,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.025,11,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.1,20,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.25,40,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.5,60,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.75,82,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.9,107,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.975,162,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.1,2,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.25,3,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.5,6,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.75,8,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.9,12,AI4Casting_Hub-Team_Ens
+Central,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.975,18,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.025,25,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.1,34,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.25,42,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.5,48,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.75,57,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.9,67,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.975,88,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.025,8,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.1,15,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.25,30,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.5,44,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.75,62,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.9,83,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.975,123,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.1,1,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.25,1,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.5,3,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.75,7,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.9,10,AI4Casting_Hub-Team_Ens
+East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.975,19,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.025,2,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.1,4,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.25,5,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.5,8,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.75,12,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.9,16,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.975,26,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.025,1,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.1,3,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.25,6,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.5,10,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.75,15,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.9,24,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.975,40,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.25,0,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.5,0,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.75,1,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.9,3,AI4Casting_Hub-Team_Ens
+North East,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.975,5,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.1,1,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.25,2,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.5,4,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.75,5,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.9,6,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.975,9,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.25,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.5,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.75,3,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.9,7,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.975,18,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.25,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.5,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.75,0,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.9,2,AI4Casting_Hub-Team_Ens
+North West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.975,4,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.025,141,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.1,172,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.25,191,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.5,213,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.75,238,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.9,271,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.975,357,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.025,53,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.1,96,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.25,147,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.5,194,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.75,250,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.9,328,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.975,505,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.025,1,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.1,6,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.25,9,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.5,13,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.75,19,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.9,30,AI4Casting_Hub-Team_Ens
+Ontario,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.975,54,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.025,31,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.1,40,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.25,46,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.5,54,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.75,63,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.9,74,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.975,106,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.025,14,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.1,31,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.25,46,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.5,60,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.75,79,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.9,99,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.975,141,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.1,1,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.25,1,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.5,3,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.75,5,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.9,9,AI4Casting_Hub-Team_Ens
+Toronto,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.975,16,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.025,16,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.1,24,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.25,28,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.5,34,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.75,41,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.9,49,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc covid hosp,1,quantile,0.975,71,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.025,15,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.1,27,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.25,36,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.5,46,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.75,60,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.9,80,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc flu hosp,1,quantile,0.975,120,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.25,0,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.5,2,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.75,4,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.9,8,AI4Casting_Hub-Team_Ens
+West,2026-12-05,2026-11-28,wk inc rsv hosp,1,quantile,0.975,21,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,46,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,53,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,59,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,66,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,73,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,83,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,109,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,15,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,28,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,38,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,48,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,60,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,75,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,109,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,1,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,3,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,4,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,7,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,8,AI4Casting_Hub-Team_Ens
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,13,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,29,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,36,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,41,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,48,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,54,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,61,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,80,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,11,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,23,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,32,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,43,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,55,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,67,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,95,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,1,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,2,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,4,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,6,AI4Casting_Hub-Team_Ens
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,13,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,4,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,5,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,6,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,8,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,10,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,14,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,23,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,1,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,3,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,6,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,8,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,13,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,17,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,31,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,0,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,0,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,0,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,1,AI4Casting_Hub-Team_Ens
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,3,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,1,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,2,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,4,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,4,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,6,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,9,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,0,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,0,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,2,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,3,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,10,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,0,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,0,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,0,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,1,AI4Casting_Hub-Team_Ens
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,3,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,154,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,177,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,192,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,205,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,219,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,239,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,315,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,84,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,126,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,154,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,180,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,212,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,251,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,356,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,1,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,6,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,8,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,10,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,14,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,20,AI4Casting_Hub-Team_Ens
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,39,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,34,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,41,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,46,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,52,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,58,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,66,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,93,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,28,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,40,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,49,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,57,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,68,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,80,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,109,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,1,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,2,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,4,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,6,AI4Casting_Hub-Team_Ens
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,11,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,18,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,24,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,27,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,31,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,36,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,41,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,61,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,20,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,29,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,35,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,42,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,50,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,61,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,87,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,0,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,0,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,2,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,4,AI4Casting_Hub-Team_Ens
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,15,AI4Casting_Hub-Team_Ens
 Central,2026-12-12,2026-11-21,wk inc covid hosp,3,quantile,0.025,29,AI4Casting_Hub-Team_Ens
 Central,2026-12-12,2026-11-21,wk inc covid hosp,3,quantile,0.1,41,AI4Casting_Hub-Team_Ens
 Central,2026-12-12,2026-11-21,wk inc covid hosp,3,quantile,0.25,48,AI4Casting_Hub-Team_Ens
