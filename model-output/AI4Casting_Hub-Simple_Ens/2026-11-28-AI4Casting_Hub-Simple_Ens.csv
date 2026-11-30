@@ -1,0 +1,749 @@
+location,reference_date,target_end_date,target,horizon,output_type,output_type_id,value
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,34
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,52
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,61
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,68
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,76
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,87
+Central,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,117
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,14
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,29
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,37
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,45
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,55
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,65
+Central,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,95
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,1
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,2
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,4
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,7
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,8
+Central,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,14
+Central,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.025,28
+Central,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.1,47
+Central,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.25,61
+Central,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.5,72
+Central,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.75,84
+Central,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.9,103
+Central,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.975,150
+Central,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.025,7
+Central,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.1,22
+Central,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.25,37
+Central,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.5,52
+Central,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.75,70
+Central,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.9,88
+Central,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.975,138
+Central,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.025,0
+Central,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.1,1
+Central,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.25,3
+Central,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.5,5
+Central,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.75,9
+Central,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.9,12
+Central,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.975,20
+Central,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.025,25
+Central,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.1,45
+Central,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.25,62
+Central,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.5,78
+Central,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.75,94
+Central,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.9,118
+Central,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.975,182
+Central,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.025,6
+Central,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.1,18
+Central,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.25,37
+Central,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.5,59
+Central,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.75,82
+Central,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.9,106
+Central,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.975,168
+Central,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.025,0
+Central,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.1,1
+Central,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.25,3
+Central,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.5,6
+Central,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.75,11
+Central,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.9,15
+Central,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.975,26
+Central,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.025,25
+Central,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.1,44
+Central,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.25,66
+Central,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.5,85
+Central,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.75,107
+Central,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.9,135
+Central,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.975,215
+Central,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.025,5
+Central,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.1,16
+Central,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.25,36
+Central,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.5,62
+Central,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.75,92
+Central,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.9,120
+Central,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.975,198
+Central,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.025,0
+Central,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.1,1
+Central,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.25,4
+Central,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.5,8
+Central,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.75,14
+Central,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.9,19
+Central,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.975,34
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,19
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,30
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,38
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,45
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,52
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,61
+East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,87
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,10
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,24
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,32
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,40
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,49
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,59
+East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,84
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,0
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,2
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,4
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,7
+East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,13
+East,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.025,17
+East,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.1,25
+East,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.25,37
+East,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.5,47
+East,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.75,58
+East,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.9,73
+East,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.975,114
+East,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.025,5
+East,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.1,16
+East,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.25,28
+East,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.5,40
+East,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.75,54
+East,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.9,70
+East,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.975,109
+East,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.025,0
+East,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.1,0
+East,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.25,1
+East,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.5,3
+East,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.75,7
+East,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.9,10
+East,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.975,20
+East,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.025,16
+East,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.1,24
+East,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.25,37
+East,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.5,50
+East,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.75,64
+East,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.9,84
+East,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.975,139
+East,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.025,4
+East,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.1,13
+East,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.25,25
+East,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.5,42
+East,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.75,60
+East,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.9,77
+East,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.975,129
+East,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.025,0
+East,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.1,0
+East,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.25,1
+East,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.5,4
+East,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.75,8
+East,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.9,13
+East,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.975,27
+East,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.025,14
+East,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.1,23
+East,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.25,37
+East,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.5,54
+East,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.75,72
+East,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.9,97
+East,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.975,165
+East,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.025,3
+East,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.1,10
+East,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.25,22
+East,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.5,43
+East,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.75,66
+East,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.9,86
+East,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.975,147
+East,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.025,0
+East,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.1,0
+East,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.25,1
+East,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.5,6
+East,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.75,11
+East,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.9,17
+East,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.975,33
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,2
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,2
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,4
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,9
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,14
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,23
+North East,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,47
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,0
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,3
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,6
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,9
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,13
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,17
+North East,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,33
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,0
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,1
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,2
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,4
+North East,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,9
+North East,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.025,1
+North East,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.1,2
+North East,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.25,3
+North East,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.5,11
+North East,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.75,21
+North East,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.9,37
+North East,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.975,82
+North East,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.025,0
+North East,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.1,3
+North East,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.25,6
+North East,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.5,11
+North East,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.75,18
+North East,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.9,25
+North East,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.975,48
+North East,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.025,0
+North East,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.1,0
+North East,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.25,0
+North East,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.5,2
+North East,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.75,4
+North East,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.9,7
+North East,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.975,15
+North East,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.025,0
+North East,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.1,1
+North East,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.25,3
+North East,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.5,15
+North East,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.75,28
+North East,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.9,50
+North East,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.975,116
+North East,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.025,0
+North East,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.1,3
+North East,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.25,6
+North East,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.5,14
+North East,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.75,22
+North East,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.9,30
+North East,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.975,62
+North East,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.025,0
+North East,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.1,0
+North East,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.25,0
+North East,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.5,4
+North East,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.75,7
+North East,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.9,10
+North East,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.975,21
+North East,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.025,0
+North East,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.1,1
+North East,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.25,3
+North East,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.5,18
+North East,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.75,36
+North East,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.9,62
+North East,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.975,146
+North East,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.025,0
+North East,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.1,3
+North East,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.25,7
+North East,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.5,16
+North East,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.75,27
+North East,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.9,36
+North East,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.975,73
+North East,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.025,0
+North East,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.1,0
+North East,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.25,1
+North East,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.5,5
+North East,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.75,9
+North East,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.9,13
+North East,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.975,26
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,0
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,1
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,1
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,4
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,7
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,13
+North West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,28
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,0
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,0
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,0
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,1
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,4
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,6
+North West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,20
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,0
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,1
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,2
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,4
+North West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,9
+North West,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.025,0
+North West,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.1,0
+North West,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.25,1
+North West,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.5,5
+North West,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.75,11
+North West,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.9,21
+North West,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.975,50
+North West,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.025,0
+North West,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.1,0
+North West,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.25,0
+North West,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.5,3
+North West,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.75,8
+North West,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.9,13
+North West,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.975,37
+North West,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.025,0
+North West,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.1,0
+North West,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.25,0
+North West,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.5,2
+North West,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.75,4
+North West,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.9,6
+North West,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.975,14
+North West,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.025,0
+North West,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.1,0
+North West,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.25,1
+North West,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.5,7
+North West,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.75,16
+North West,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.9,29
+North West,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.975,71
+North West,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.025,0
+North West,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.1,0
+North West,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.25,0
+North West,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.5,6
+North West,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.75,13
+North West,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.9,18
+North West,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.975,54
+North West,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.025,0
+North West,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.1,0
+North West,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.25,0
+North West,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.5,3
+North West,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.75,6
+North West,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.9,9
+North West,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.975,19
+North West,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.025,0
+North West,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.1,1
+North West,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.25,1
+North West,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.5,9
+North West,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.75,21
+North West,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.9,37
+North West,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.975,92
+North West,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.025,0
+North West,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.1,0
+North West,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.25,0
+North West,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.5,8
+North West,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.75,18
+North West,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.9,24
+North West,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.975,65
+North West,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.025,0
+North West,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.1,0
+North West,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.25,1
+North West,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.5,4
+North West,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.75,8
+North West,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.9,12
+North West,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.975,25
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,148
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,176
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,191
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,202
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,215
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,232
+Ontario,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,296
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,97
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,132
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,151
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,170
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,193
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,220
+Ontario,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,296
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,1
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,5
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,7
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,9
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,12
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,17
+Ontario,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,33
+Ontario,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.025,121
+Ontario,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.1,169
+Ontario,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.25,191
+Ontario,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.5,211
+Ontario,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.75,233
+Ontario,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.9,264
+Ontario,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.975,348
+Ontario,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.025,62
+Ontario,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.1,104
+Ontario,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.25,139
+Ontario,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.5,174
+Ontario,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.75,213
+Ontario,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.9,266
+Ontario,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.975,398
+Ontario,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.025,0
+Ontario,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.1,4
+Ontario,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.25,8
+Ontario,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.5,11
+Ontario,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.75,17
+Ontario,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.9,25
+Ontario,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.975,46
+Ontario,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.025,102
+Ontario,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.1,164
+Ontario,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.25,192
+Ontario,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.5,220
+Ontario,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.75,247
+Ontario,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.9,286
+Ontario,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.975,393
+Ontario,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.025,45
+Ontario,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.1,79
+Ontario,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.25,132
+Ontario,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.5,178
+Ontario,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.75,234
+Ontario,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.9,303
+Ontario,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.975,474
+Ontario,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.025,0
+Ontario,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.1,5
+Ontario,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.25,9
+Ontario,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.5,15
+Ontario,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.75,23
+Ontario,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.9,35
+Ontario,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.975,64
+Ontario,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.025,92
+Ontario,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.1,158
+Ontario,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.25,193
+Ontario,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.5,228
+Ontario,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.75,266
+Ontario,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.9,313
+Ontario,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.975,441
+Ontario,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.025,29
+Ontario,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.1,69
+Ontario,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.25,120
+Ontario,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.5,181
+Ontario,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.75,259
+Ontario,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.9,350
+Ontario,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.975,553
+Ontario,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.025,1
+Ontario,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.1,4
+Ontario,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.25,10
+Ontario,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.5,20
+Ontario,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.75,34
+Ontario,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.9,50
+Ontario,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.975,88
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,23
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,40
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,48
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,54
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,61
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,71
+Toronto,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,102
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,26
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,41
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,47
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,54
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,63
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,73
+Toronto,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,98
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,0
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,2
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,4
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,6
+Toronto,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,13
+Toronto,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.025,20
+Toronto,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.1,35
+Toronto,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.25,48
+Toronto,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.5,59
+Toronto,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.75,70
+Toronto,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.9,86
+Toronto,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.975,135
+Toronto,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.025,11
+Toronto,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.1,33
+Toronto,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.25,44
+Toronto,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.5,56
+Toronto,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.75,71
+Toronto,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.9,86
+Toronto,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.975,127
+Toronto,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.025,0
+Toronto,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.1,0
+Toronto,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.25,1
+Toronto,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.5,3
+Toronto,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.75,6
+Toronto,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.9,9
+Toronto,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.975,18
+Toronto,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.025,19
+Toronto,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.1,31
+Toronto,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.25,48
+Toronto,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.5,62
+Toronto,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.75,76
+Toronto,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.9,98
+Toronto,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.975,160
+Toronto,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.025,8
+Toronto,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.1,26
+Toronto,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.25,42
+Toronto,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.5,60
+Toronto,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.75,79
+Toronto,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.9,101
+Toronto,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.975,153
+Toronto,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.025,0
+Toronto,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.1,0
+Toronto,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.25,1
+Toronto,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.5,4
+Toronto,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.75,8
+Toronto,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.9,12
+Toronto,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.975,25
+Toronto,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.025,19
+Toronto,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.1,29
+Toronto,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.25,47
+Toronto,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.5,65
+Toronto,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.75,85
+Toronto,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.9,111
+Toronto,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.975,189
+Toronto,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.025,7
+Toronto,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.1,25
+Toronto,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.25,42
+Toronto,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.5,64
+Toronto,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.75,89
+Toronto,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.9,113
+Toronto,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.975,177
+Toronto,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.025,0
+Toronto,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.1,0
+Toronto,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.25,1
+Toronto,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.5,5
+Toronto,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.75,11
+Toronto,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.9,17
+Toronto,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.975,32
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.025,12
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.1,18
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.25,25
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.5,31
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.75,36
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.9,45
+West,2026-11-28,2026-11-28,wk inc covid hosp,0,quantile,0.975,71
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.025,19
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.1,32
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.25,36
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.5,43
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.75,49
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.9,58
+West,2026-11-28,2026-11-28,wk inc flu hosp,0,quantile,0.975,82
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.025,0
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.1,0
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.25,0
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.5,1
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.75,3
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.9,5
+West,2026-11-28,2026-11-28,wk inc rsv hosp,0,quantile,0.975,15
+West,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.025,11
+West,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.1,16
+West,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.25,25
+West,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.5,34
+West,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.75,43
+West,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.9,58
+West,2026-11-28,2026-12-05,wk inc covid hosp,1,quantile,0.975,100
+West,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.025,12
+West,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.1,31
+West,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.25,38
+West,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.5,48
+West,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.75,60
+West,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.9,74
+West,2026-11-28,2026-12-05,wk inc flu hosp,1,quantile,0.975,114
+West,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.025,0
+West,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.1,0
+West,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.25,0
+West,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.5,2
+West,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.75,5
+West,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.9,8
+West,2026-11-28,2026-12-05,wk inc rsv hosp,1,quantile,0.975,22
+West,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.025,10
+West,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.1,16
+West,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.25,27
+West,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.5,39
+West,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.75,52
+West,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.9,71
+West,2026-11-28,2026-12-12,wk inc covid hosp,2,quantile,0.975,127
+West,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.025,8
+West,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.1,30
+West,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.25,39
+West,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.5,53
+West,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.75,71
+West,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.9,89
+West,2026-11-28,2026-12-12,wk inc flu hosp,2,quantile,0.975,145
+West,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.025,0
+West,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.1,0
+West,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.25,0
+West,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.5,3
+West,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.75,8
+West,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.9,14
+West,2026-11-28,2026-12-12,wk inc rsv hosp,2,quantile,0.975,30
+West,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.025,9
+West,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.1,15
+West,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.25,27
+West,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.5,42
+West,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.75,60
+West,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.9,84
+West,2026-11-28,2026-12-19,wk inc covid hosp,3,quantile,0.975,154
+West,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.025,8
+West,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.1,30
+West,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.25,42
+West,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.5,62
+West,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.75,87
+West,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.9,113
+West,2026-11-28,2026-12-19,wk inc flu hosp,3,quantile,0.975,181
+West,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.025,0
+West,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.1,0
+West,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.25,1
+West,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.5,5
+West,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.75,12
+West,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.9,20
+West,2026-11-28,2026-12-19,wk inc rsv hosp,3,quantile,0.975,42
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2026-10-17,0
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2026-10-24,0
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2026-10-31,0
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-07,0
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-14,0
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-21,0.007833333333333333
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-28,0.009833333333333333
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-05,0.015
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-12,0.02383333333333333
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-19,0.049166666666666664
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-26,0.0945
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-02,0.15983333333333333
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-09,0.11383333333333334
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-16,0.06533333333333334
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-23,0.0535
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-30,0.079
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-06,0.10433333333333333
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-13,0.07916666666666666
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-20,0.03816666666666667
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-27,0.025166666666666667
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-06,0.021166666666666667
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-13,0.016166666666666666
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-20,0.013833333333333333
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-27,0.010166666666666666
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-03,0.006
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-10,0.005666666666666666
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-17,0.0036666666666666666
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-24,0.0014999999999999998
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-01,0.002
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-08,3.333333333333333e-4
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-15,3.333333333333333e-4
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-22,3.333333333333333e-4
+Ontario,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-29,3.333333333333333e-4
+Ontario,2026-11-28,,peak inc flu hosp,,quantile,0.025,230
+Ontario,2026-11-28,,peak inc flu hosp,,quantile,0.1,354
+Ontario,2026-11-28,,peak inc flu hosp,,quantile,0.25,495
+Ontario,2026-11-28,,peak inc flu hosp,,quantile,0.5,614
+Ontario,2026-11-28,,peak inc flu hosp,,quantile,0.75,755
+Ontario,2026-11-28,,peak inc flu hosp,,quantile,0.9,1112
+Ontario,2026-11-28,,peak inc flu hosp,,quantile,0.975,1779
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2026-10-17,0
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2026-10-24,0
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2026-10-31,0
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-07,0
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-14,0
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-21,0.026166666666666668
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-28,0.021166666666666667
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-05,0.027
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-12,0.030833333333333334
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-19,0.042
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-26,0.0635
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-02,0.12083333333333333
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-09,0.11716666666666667
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-16,0.082
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-23,0.0615
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-30,0.07316666666666667
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-06,0.10016666666666667
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-13,0.07466666666666666
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-20,0.0415
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-27,0.024999999999999998
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-06,0.018500000000000003
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-13,0.0165
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-20,0.016833333333333332
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-27,0.0115
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-03,0.0085
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-10,0.006166666666666667
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-17,0.0055
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-24,0.0035
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-01,0.002833333333333333
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-08,0.0015
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-15,6.666666666666666e-4
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-22,1.6666666666666666e-4
+Central,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-29,0.0011666666666666668
+Central,2026-11-28,,peak inc flu hosp,,quantile,0.025,55
+Central,2026-11-28,,peak inc flu hosp,,quantile,0.1,80
+Central,2026-11-28,,peak inc flu hosp,,quantile,0.25,134
+Central,2026-11-28,,peak inc flu hosp,,quantile,0.5,186
+Central,2026-11-28,,peak inc flu hosp,,quantile,0.75,296
+Central,2026-11-28,,peak inc flu hosp,,quantile,0.9,448
+Central,2026-11-28,,peak inc flu hosp,,quantile,0.975,746
+East,2026-11-28,,peak week inc flu hosp,,pmf,2026-10-17,0
+East,2026-11-28,,peak week inc flu hosp,,pmf,2026-10-24,0
+East,2026-11-28,,peak week inc flu hosp,,pmf,2026-10-31,0
+East,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-07,0.048
+East,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-14,0
+East,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-21,0
+East,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-28,0.03866666666666667
+East,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-05,0.03183333333333333
+East,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-12,0.0395
+East,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-19,0.04416666666666667
+East,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-26,0.06916666666666667
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-02,0.105
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-09,0.11399999999999999
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-16,0.07866666666666666
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-23,0.043333333333333335
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-30,0.04416666666666667
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-06,0.07300000000000001
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-13,0.09533333333333334
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-20,0.07116666666666667
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-27,0.03216666666666667
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-06,0.016666666666666666
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-13,0.017833333333333333
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-20,0.012833333333333334
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-27,0.009
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-03,0.005833333333333333
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-10,0.005
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-17,0.0021666666666666666
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-24,0.001
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-01,0.001
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-08,1.6666666666666666e-4
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-15,3.333333333333333e-4
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-22,0
+East,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-29,0
+East,2026-11-28,,peak inc flu hosp,,quantile,0.025,31
+East,2026-11-28,,peak inc flu hosp,,quantile,0.1,44
+East,2026-11-28,,peak inc flu hosp,,quantile,0.25,66
+East,2026-11-28,,peak inc flu hosp,,quantile,0.5,100
+East,2026-11-28,,peak inc flu hosp,,quantile,0.75,160
+East,2026-11-28,,peak inc flu hosp,,quantile,0.9,240
+East,2026-11-28,,peak inc flu hosp,,quantile,0.975,389
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2026-10-17,0
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2026-10-24,0
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2026-10-31,0.037
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-07,0
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-14,0
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-21,0
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2026-11-28,0.029166666666666667
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-05,0.0315
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-12,0.0475
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-19,0.06216666666666667
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2026-12-26,0.09999999999999999
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-02,0.129
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-09,0.10566666666666666
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-16,0.09716666666666667
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-23,0.10116666666666667
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-01-30,0.07916666666666666
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-06,0.04583333333333334
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-13,0.030500000000000003
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-20,0.0265
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-02-27,0.017666666666666667
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-06,0.016
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-13,0.012499999999999999
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-20,0.011833333333333333
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-03-27,0.006666666666666667
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-03,0.003
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-10,0.0031666666666666666
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-17,0.0025
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-04-24,0.0013333333333333333
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-01,0.001
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-08,8.333333333333334e-4
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-15,8.333333333333334e-4
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-22,0
+Toronto,2026-11-28,,peak week inc flu hosp,,pmf,2027-05-29,3.333333333333333e-4
+Toronto,2026-11-28,,peak inc flu hosp,,quantile,0.025,45
+Toronto,2026-11-28,,peak inc flu hosp,,quantile,0.1,63
+Toronto,2026-11-28,,peak inc flu hosp,,quantile,0.25,94
+Toronto,2026-11-28,,peak inc flu hosp,,quantile,0.5,111
+Toronto,2026-11-28,,peak inc flu hosp,,quantile,0.75,176
+Toronto,2026-11-28,,peak inc flu hosp,,quantile,0.9,264
+Toronto,2026-11-28,,peak inc flu hosp,,quantile,0.975,463
