@@ -42,8 +42,13 @@ async function openReport(page) {
 
   for (let attempt = 1; attempt <= 3; attempt++) {
     failedResource = undefined;
+    let status;
     try {
       const response = await page.goto(REPORT_URL, { waitUntil: "domcontentloaded" });
+      status = response?.status();
+      if (status === 403) {
+        throw new Error("PHO denied access to the report (HTTP 403). Export the current Outcomes CSV from PHO and commit it to auxiliary-data/pho-outcomes.csv on main to run target processing.");
+      }
       if (!response?.ok()) {
         throw new Error(`PHO report returned HTTP ${response?.status() ?? "unknown"}`);
       }
@@ -65,7 +70,7 @@ async function openReport(page) {
       })).catch(() => ({}));
       console.error(`PHO report startup attempt ${attempt}/3: ${error.message}`,
         { ...diagnostic, failedResource });
-      if (attempt === 3) throw error;
+      if (status === 403 || attempt === 3) throw error;
       await new Promise((resolve) => setTimeout(resolve, attempt * 5_000));
     }
   }

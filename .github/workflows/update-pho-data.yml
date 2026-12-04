@@ -2,6 +2,9 @@ name: Update PHO target data
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [auxiliary-data/pho-outcomes.csv]
   schedule:
     # Run every Friday at 12:30 PM Toronto time.
     - cron: "30 12 * * 5"
@@ -27,6 +30,7 @@ jobs:
           fetch-depth: 0
 
       - name: Set up Node.js
+        if: github.event_name != 'push'
         uses: actions/setup-node@v6
         with:
           node-version: 22
@@ -34,10 +38,12 @@ jobs:
           cache-dependency-path: scripts/package-lock.json
 
       - name: Install dashboard retrieval dependency
+        if: github.event_name != 'push'
         working-directory: scripts
         run: npm ci
 
       - name: Download PHO Outcomes data
+        if: github.event_name != 'push'
         working-directory: scripts
         run: npm run fetch:pho-outcomes
 
