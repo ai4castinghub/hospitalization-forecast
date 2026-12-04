@@ -27,15 +27,55 @@ const browser = await chromium.launch({
   headless: true,
 });
 
+async function openReport(page) {
+  let failedResource;
+  const resourceLabel = (request) =>
+    `${request.resourceType()} from ${new URL(request.url()).hostname}`;
+  page.on("requestfailed", (request) => {
+    failedResource = `${resourceLabel(request)}: ${request.failure()?.errorText}`;
+  });
+  page.on("response", (response) => {
+    if (response.status() >= 400) {
+      failedResource = `${resourceLabel(response.request())}: HTTP ${response.status()}`;
+    }
+  });
+
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    failedResource = undefined;
+    try {
+      const response = await page.goto(REPORT_URL, { waitUntil: "domcontentloaded" });
+      if (!response?.ok()) {
+        throw new Error(`PHO report returned HTTP ${response?.status() ?? "unknown"}`);
+      }
+      await page.waitForFunction(() => {
+        const container = document.getElementById("embedContainer");
+        // The SDK can load before it registers the report on the container.
+        try {
+          return Boolean(container && window.powerbi?.get(container));
+        } catch {
+          return false;
+        }
+      });
+      return;
+    } catch (error) {
+      const diagnostic = await page.evaluate(() => ({
+        title: document.title,
+        container: Boolean(document.getElementById("embedContainer")),
+        sdk: Boolean(window.powerbi),
+      })).catch(() => ({}));
+      console.error(`PHO report startup attempt ${attempt}/3: ${error.message}`,
+        { ...diagnostic, failedResource });
+      if (attempt === 3) throw error;
+      await new Promise((resolve) => setTimeout(resolve, attempt * 5_000));
+    }
+  }
+}
+
 try {
   const page = await browser.newPage({ locale: "en-CA" });
   page.setDefaultTimeout(60_000);
 
-  await page.goto(REPORT_URL, { waitUntil: "domcontentloaded" });
-  await page.waitForFunction(() => {
-    const container = document.getElementById("embedContainer");
-    return Boolean(container && window.powerbi?.get(container));
-  });
+  await openReport(page);
 
   const reportState = await page.evaluate(async () => {
     const container = document.getElementById("embedContainer");
