@@ -1,18 +1,25 @@
 time,geo_value,geo_type,admissions
-2026-11-21,Central,OH Region,55
+2026-11-28,Central,OH Region,53
+2026-11-28,East,OH Region,43
+2026-11-28,North East,OH Region,13
+2026-11-28,North West,OH Region,1
+2026-11-28,Ontario,Province,237
+2026-11-28,Toronto,OH Region,62
+2026-11-28,West,OH Region,65
+2026-11-21,Central,OH Region,57
 2026-11-21,East,OH Region,24
 2026-11-21,North East,OH Region,5
 2026-11-21,North West,OH Region,2
-2026-11-21,Ontario,Province,160
+2026-11-21,Ontario,Province,163
 2026-11-21,Toronto,OH Region,35
-2026-11-21,West,OH Region,39
+2026-11-21,West,OH Region,40
 2026-11-14,Central,OH Region,45
 2026-11-14,East,OH Region,31
 2026-11-14,North East,OH Region,0
 2026-11-14,North West,OH Region,0
-2026-11-14,Ontario,Province,139
+2026-11-14,Ontario,Province,140
 2026-11-14,Toronto,OH Region,31
-2026-11-14,West,OH Region,32
+2026-11-14,West,OH Region,33
 2026-11-07,Central,OH Region,49
 2026-11-07,East,OH Region,31
 2026-11-07,North East,OH Region,2
