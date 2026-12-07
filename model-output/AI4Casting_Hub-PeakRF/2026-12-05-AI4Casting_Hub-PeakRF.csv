@@ -1,0 +1,161 @@
+location,reference_date,target_end_date,target,horizon,output_type,output_type_id,value
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2026-10-17,0
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2026-10-24,0
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2026-10-31,0
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-07,0
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-14,0
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-21,0
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-28,0.0035
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-05,0.0305
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-12,0.0505
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-19,0.085
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-26,0.1185
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-02,0.224
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-09,0.1375
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-16,0.0625
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-23,0.0545
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-30,0.0435
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-06,0.04
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-13,0.0345
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-20,0.025
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-27,0.0235
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-06,0.017
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-13,0.0155
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-20,0.011
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-27,0.008
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-03,0.006
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-10,0.0035
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-17,0.001
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-24,0.002
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-01,5e-4
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-08,0.001
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-15,0.0015
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-22,0
+Ontario,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-29,0
+Ontario,2026-12-05,,peak inc flu hosp,,quantile,0.025,295
+Ontario,2026-12-05,,peak inc flu hosp,,quantile,0.1,413
+Ontario,2026-12-05,,peak inc flu hosp,,quantile,0.25,557
+Ontario,2026-12-05,,peak inc flu hosp,,quantile,0.5,807
+Ontario,2026-12-05,,peak inc flu hosp,,quantile,0.75,1096
+Ontario,2026-12-05,,peak inc flu hosp,,quantile,0.9,1420
+Ontario,2026-12-05,,peak inc flu hosp,,quantile,0.975,1840
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2026-10-17,0
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2026-10-24,0
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2026-10-31,0
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-07,0
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-14,0
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-21,0.0665
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-28,0
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-05,0.0565
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-12,0.0455
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-19,0.062
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-26,0.1075
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-02,0.159
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-09,0.099
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-16,0.0695
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-23,0.049
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-30,0.039
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-06,0.0435
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-13,0.0345
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-20,0.032
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-27,0.0235
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-06,0.019
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-13,0.018
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-20,0.0145
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-27,0.016
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-03,0.015
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-10,0.008
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-17,0.0085
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-24,0.0065
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-01,0.003
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-08,0.001
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-15,0.0025
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-22,0.001
+Central,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-29,0
+Central,2026-12-05,,peak inc flu hosp,,quantile,0.025,57
+Central,2026-12-05,,peak inc flu hosp,,quantile,0.1,66
+Central,2026-12-05,,peak inc flu hosp,,quantile,0.25,113
+Central,2026-12-05,,peak inc flu hosp,,quantile,0.5,218
+Central,2026-12-05,,peak inc flu hosp,,quantile,0.75,324
+Central,2026-12-05,,peak inc flu hosp,,quantile,0.9,467
+Central,2026-12-05,,peak inc flu hosp,,quantile,0.975,682
+East,2026-12-05,,peak week inc flu hosp,,pmf,2026-10-17,0
+East,2026-12-05,,peak week inc flu hosp,,pmf,2026-10-24,0
+East,2026-12-05,,peak week inc flu hosp,,pmf,2026-10-31,0
+East,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-07,0
+East,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-14,0
+East,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-21,0
+East,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-28,0.111
+East,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-05,0.076
+East,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-12,0.0775
+East,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-19,0.0635
+East,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-26,0.0955
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-02,0.1345
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-09,0.0915
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-16,0.045
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-23,0.0425
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-30,0.0395
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-06,0.038
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-13,0.0295
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-20,0.031
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-27,0.031
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-06,0.0175
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-13,0.02
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-20,0.0185
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-27,0.0125
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-03,0.0065
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-10,0.006
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-17,0.0035
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-24,0.004
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-01,0.002
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-08,0.001
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-15,5e-4
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-22,0.0015
+East,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-29,5e-4
+East,2026-12-05,,peak inc flu hosp,,quantile,0.025,43
+East,2026-12-05,,peak inc flu hosp,,quantile,0.1,43
+East,2026-12-05,,peak inc flu hosp,,quantile,0.25,58
+East,2026-12-05,,peak inc flu hosp,,quantile,0.5,112
+East,2026-12-05,,peak inc flu hosp,,quantile,0.75,187
+East,2026-12-05,,peak inc flu hosp,,quantile,0.9,274
+East,2026-12-05,,peak inc flu hosp,,quantile,0.975,412
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2026-10-17,0
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2026-10-24,0
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2026-10-31,0
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-07,0
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-14,0
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-21,0
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2026-11-28,0.051
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-05,0.077
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-12,0.1175
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-19,0.1145
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2026-12-26,0.124
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-02,0.1465
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-09,0.0935
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-16,0.059
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-23,0.048
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-01-30,0.0365
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-06,0.0335
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-13,0.0245
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-20,0.0255
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-02-27,0.0145
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-06,0.0065
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-13,0.0055
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-20,0.0045
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-03-27,0.0055
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-03,0.0015
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-10,0.0015
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-17,0.003
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-04-24,0.0015
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-01,5e-4
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-08,0.0025
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-15,5e-4
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-22,5e-4
+Toronto,2026-12-05,,peak week inc flu hosp,,pmf,2027-05-29,0.001
+Toronto,2026-12-05,,peak inc flu hosp,,quantile,0.025,62
+Toronto,2026-12-05,,peak inc flu hosp,,quantile,0.1,82
+Toronto,2026-12-05,,peak inc flu hosp,,quantile,0.25,124
+Toronto,2026-12-05,,peak inc flu hosp,,quantile,0.5,197
+Toronto,2026-12-05,,peak inc flu hosp,,quantile,0.75,294
+Toronto,2026-12-05,,peak inc flu hosp,,quantile,0.9,412
+Toronto,2026-12-05,,peak inc flu hosp,,quantile,0.975,548
