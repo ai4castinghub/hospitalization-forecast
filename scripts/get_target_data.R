@@ -3,7 +3,7 @@ library(lubridate)
 library(readr)
 library(tidyr)
 
-# The Power BI export is deliberately retained as the raw source artifact.
+# keep the raw pho csv.
 pho_outcomes_file <- "./auxiliary-data/pho-outcomes.csv"
 phu_region_mapping_file <- "./auxiliary-data/phu_region_mapping.csv"
 target_dir <- "./target-data"
@@ -56,14 +56,24 @@ season_values <- hospital_bed_occupancy_raw |>
   distinct() |>
   pull(season)
 
-if (length(season_values) != 1) {
+if (length(season_values) == 0) {
   stop(
-    "Expected exactly one respiratory season in the PHO export; found: ",
+    "Expected a respiratory season in the PHO export; found: ",
     paste(season_values, collapse = ", ")
   )
 }
 
-current_season <- season_values[[1]]
+# use the latest season.
+current_season <- sort(season_values, decreasing = TRUE)[[1]]
+hospital_bed_occupancy_raw <- hospital_bed_occupancy_raw |>
+  filter(trimws(as.character(`Respiratory season`)) == current_season) |>
+  # match the names in the region mapping.
+  mutate(`Public health unit` = recode(
+    trimws(as.character(`Public health unit`)),
+    "Grey Bruce Public Health" = "Grey Bruce Health Unit",
+    "Region of Waterloo Public Health and Paramedic Services" =
+      "Region of Waterloo Public Health and Emergency Services"
+  ))
 current_start_year <- as.integer(substr(current_season, 1, 4))
 current_end_year <- current_start_year + 1L
 current_season_dir_name <- sprintf(
@@ -76,10 +86,11 @@ target_rows <- hospital_bed_occupancy_raw |>
     Outcome = trimws(as.character(Outcome)),
     time = as.Date(parse_date_time(
       as.character(`Week end date`),
-      orders = c("ymd HMS", "ymd"),
+      orders = c("ymd HMS", "ymd", "dby"),
       quiet = TRUE
     )),
-    Number = suppressWarnings(as.numeric(Number))
+    # match dashboard rounding before regional sums.
+    Number = round(suppressWarnings(as.numeric(Number)))
   ) |>
   filter(
     !is.na(`Public health unit`),
@@ -164,7 +175,7 @@ admissions_result <- tryCatch({
     filter(trimws(as.character(Outcome)) == "Influenza hospital admissions") |>
     transmute(phu = trimws(as.character(`Public health unit`)),
               time = as.Date(parse_date_time(as.character(`Week end date`),
-                                              orders = c("ymd HMS", "ymd"), quiet = TRUE)),
+                                              orders = c("ymd HMS", "ymd", "dby"), quiet = TRUE)),
               admissions = suppressWarnings(as.numeric(Number))) |>
     filter(!is.na(phu), phu != "")
   if (nrow(admission_rows) == 0 || anyNA(admission_rows) ||

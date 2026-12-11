@@ -1,9 +1,16 @@
 time,geo_value,geo_type,covid,flu,rsv
-2026-11-28,Central,OH Region,51,46,7
-2026-11-28,East,OH Region,42,41,6
+2026-12-05,Central,OH Region,46,64,9
+2026-12-05,East,OH Region,80,50,6
+2026-12-05,North East,OH Region,9,13,1
+2026-12-05,North West,OH Region,12,2,0
+2026-12-05,Ontario,Province,243,269,25
+2026-12-05,Toronto,OH Region,54,77,7
+2026-12-05,West,OH Region,43,66,2
+2026-11-28,Central,OH Region,52,46,7
+2026-11-28,East,OH Region,42,42,6
 2026-11-28,North East,OH Region,6,21,0
 2026-11-28,North West,OH Region,9,0,1
-2026-11-28,Ontario,Province,204,228,20
+2026-11-28,Ontario,Province,205,229,20
 2026-11-28,Toronto,OH Region,59,61,6
 2026-11-28,West,OH Region,36,61,1
 2026-11-21,Central,OH Region,64,41,4

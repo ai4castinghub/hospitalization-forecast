@@ -2,7 +2,9 @@
   "name": "ai4casting-hospitalization-forecast",
   "private": true,
   "scripts": {
-    "fetch:pho-outcomes": "node fetch-pho-outcomes.mjs"
+    "fetch:pho-outcomes": "node download-pho-outcomes.mjs",
+    "fetch:pho-dashboard": "node fetch-pho-outcomes.mjs",
+    "test:pho-download": "node --test download-pho-outcomes.test.mjs"
   },
   "dependencies": {
     "playwright-core": "1.62.1"

@@ -1,4 +1,11 @@
 time,geo_value,geo_type,admissions
+2026-12-05,Central,OH Region,92
+2026-12-05,East,OH Region,65
+2026-12-05,North East,OH Region,6
+2026-12-05,North West,OH Region,4
+2026-12-05,Ontario,Province,331
+2026-12-05,Toronto,OH Region,76
+2026-12-05,West,OH Region,88
 2026-11-28,Central,OH Region,53
 2026-11-28,East,OH Region,43
 2026-11-28,North East,OH Region,13
