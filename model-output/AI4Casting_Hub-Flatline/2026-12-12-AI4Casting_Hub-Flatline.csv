@@ -1,0 +1,589 @@
+location,reference_date,target_end_date,target,horizon,output_type,output_type_id,value
+Central,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.025,0
+Central,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.1,14
+Central,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.25,38
+Central,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.5,46
+Central,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.75,54
+Central,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.9,78
+Central,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.975,147
+East,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.025,0
+East,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.1,48
+East,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.25,72
+East,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.5,80
+East,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.75,88
+East,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.9,112
+East,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.975,181
+North East,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.025,0
+North East,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.1,0
+North East,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.25,1
+North East,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.5,9
+North East,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.75,17
+North East,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.9,41
+North East,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.975,110
+North West,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.025,0
+North West,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.1,0
+North West,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.25,4
+North West,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.5,12
+North West,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.75,20
+North West,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.9,44
+North West,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.975,113
+Ontario,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.025,142
+Ontario,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.1,211
+Ontario,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.25,235
+Ontario,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.5,243
+Ontario,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.75,251
+Ontario,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.9,275
+Ontario,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.975,344
+Toronto,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.025,0
+Toronto,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.1,22
+Toronto,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.25,46
+Toronto,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.5,54
+Toronto,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.75,62
+Toronto,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.9,86
+Toronto,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.975,155
+West,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.025,0
+West,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.1,11
+West,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.25,35
+West,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.5,43
+West,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.75,51
+West,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.9,75
+West,2026-12-12,2026-12-12,wk inc covid hosp,0,quantile,0.975,144
+Central,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.025,0
+Central,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.1,0
+Central,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.25,33
+Central,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.5,46
+Central,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.75,59
+Central,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.9,104
+Central,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.975,243
+East,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.025,0
+East,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.1,22
+East,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.25,67
+East,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.5,80
+East,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.75,93
+East,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.9,138
+East,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.975,277
+North East,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.025,0
+North East,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.1,0
+North East,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.25,0
+North East,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.5,9
+North East,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.75,22
+North East,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.9,67
+North East,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.975,206
+North West,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.025,0
+North West,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.1,0
+North West,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.25,0
+North West,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.5,12
+North West,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.75,25
+North West,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.9,70
+North West,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.975,209
+Ontario,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.025,46
+Ontario,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.1,185
+Ontario,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.25,230
+Ontario,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.5,243
+Ontario,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.75,256
+Ontario,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.9,301
+Ontario,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.975,440
+Toronto,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.025,0
+Toronto,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.1,0
+Toronto,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.25,41
+Toronto,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.5,54
+Toronto,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.75,67
+Toronto,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.9,112
+Toronto,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.975,251
+West,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.025,0
+West,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.1,0
+West,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.25,30
+West,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.5,43
+West,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.75,56
+West,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.9,101
+West,2026-12-12,2026-12-19,wk inc covid hosp,1,quantile,0.975,240
+Central,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.025,0
+Central,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.1,0
+Central,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.25,28
+Central,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.5,46
+Central,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.75,64
+Central,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.9,126
+Central,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.975,322
+East,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.025,0
+East,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.1,0
+East,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.25,62
+East,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.5,80
+East,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.75,98
+East,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.9,160
+East,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.975,356
+North East,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.025,0
+North East,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.1,0
+North East,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.25,0
+North East,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.5,9
+North East,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.75,27
+North East,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.9,89
+North East,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.975,285
+North West,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.025,0
+North West,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.1,0
+North West,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.25,0
+North West,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.5,12
+North West,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.75,30
+North West,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.9,92
+North West,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.975,288
+Ontario,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.025,0
+Ontario,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.1,163
+Ontario,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.25,225
+Ontario,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.5,243
+Ontario,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.75,261
+Ontario,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.9,323
+Ontario,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.975,519
+Toronto,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.025,0
+Toronto,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.1,0
+Toronto,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.25,36
+Toronto,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.5,54
+Toronto,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.75,72
+Toronto,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.9,134
+Toronto,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.975,330
+West,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.025,0
+West,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.1,0
+West,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.25,25
+West,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.5,43
+West,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.75,61
+West,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.9,123
+West,2026-12-12,2026-12-26,wk inc covid hosp,2,quantile,0.975,319
+Central,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.025,0
+Central,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.1,0
+Central,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.25,24
+Central,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.5,46
+Central,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.75,68
+Central,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.9,146
+Central,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.975,421
+East,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.025,0
+East,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.1,0
+East,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.25,58
+East,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.5,80
+East,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.75,102
+East,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.9,180
+East,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.975,455
+North East,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.025,0
+North East,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.1,0
+North East,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.25,0
+North East,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.5,9
+North East,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.75,31
+North East,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.9,109
+North East,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.975,384
+North West,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.025,0
+North West,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.1,0
+North West,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.25,0
+North West,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.5,12
+North West,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.75,34
+North West,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.9,112
+North West,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.975,387
+Ontario,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.025,0
+Ontario,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.1,143
+Ontario,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.25,221
+Ontario,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.5,243
+Ontario,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.75,265
+Ontario,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.9,343
+Ontario,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.975,618
+Toronto,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.025,0
+Toronto,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.1,0
+Toronto,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.25,32
+Toronto,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.5,54
+Toronto,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.75,76
+Toronto,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.9,154
+Toronto,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.975,429
+West,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.025,0
+West,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.1,0
+West,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.25,21
+West,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.5,43
+West,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.75,65
+West,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.9,143
+West,2026-12-12,2027-01-02,wk inc covid hosp,3,quantile,0.975,418
+Central,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.025,0
+Central,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.1,4
+Central,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.25,8
+Central,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.5,9
+Central,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.75,10
+Central,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.9,14
+Central,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.975,26
+East,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.025,0
+East,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.1,1
+East,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.25,5
+East,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.5,6
+East,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.75,7
+East,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.9,11
+East,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.975,23
+North East,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.025,0
+North East,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.1,0
+North East,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.25,0
+North East,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.5,1
+North East,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.75,2
+North East,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.9,6
+North East,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.975,18
+North West,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.025,0
+North West,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.1,0
+North West,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.25,0
+North West,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.5,0
+North West,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.75,1
+North West,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.9,5
+North West,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.975,17
+Ontario,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.025,8
+Ontario,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.1,20
+Ontario,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.25,24
+Ontario,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.5,25
+Ontario,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.75,26
+Ontario,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.9,30
+Ontario,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.975,42
+Toronto,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.025,0
+Toronto,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.1,2
+Toronto,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.25,6
+Toronto,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.5,7
+Toronto,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.75,8
+Toronto,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.9,12
+Toronto,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.975,24
+West,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.025,0
+West,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.1,0
+West,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.25,1
+West,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.5,2
+West,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.75,3
+West,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.9,7
+West,2026-12-12,2026-12-12,wk inc rsv hosp,0,quantile,0.975,19
+Central,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.025,0
+Central,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.1,1
+Central,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.25,7
+Central,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.5,9
+Central,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.75,11
+Central,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.9,17
+Central,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.975,41
+East,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.025,0
+East,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.1,0
+East,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.25,4
+East,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.5,6
+East,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.75,8
+East,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.9,14
+East,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.975,38
+North East,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.025,0
+North East,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.1,0
+North East,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.25,0
+North East,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.5,1
+North East,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.75,3
+North East,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.9,9
+North East,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.975,33
+North West,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.025,0
+North West,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.1,0
+North West,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.25,0
+North West,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.5,0
+North West,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.75,2
+North West,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.9,8
+North West,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.975,32
+Ontario,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.025,0
+Ontario,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.1,17
+Ontario,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.25,23
+Ontario,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.5,25
+Ontario,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.75,27
+Ontario,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.9,33
+Ontario,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.975,57
+Toronto,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.025,0
+Toronto,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.1,0
+Toronto,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.25,5
+Toronto,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.5,7
+Toronto,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.75,9
+Toronto,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.9,15
+Toronto,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.975,39
+West,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.025,0
+West,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.1,0
+West,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.25,0
+West,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.5,2
+West,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.75,4
+West,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.9,10
+West,2026-12-12,2026-12-19,wk inc rsv hosp,1,quantile,0.975,34
+Central,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.025,0
+Central,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.1,0
+Central,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.25,7
+Central,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.5,9
+Central,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.75,11
+Central,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.9,21
+Central,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.975,53
+East,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.025,0
+East,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.1,0
+East,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.25,4
+East,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.5,6
+East,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.75,8
+East,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.9,18
+East,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.975,50
+North East,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.025,0
+North East,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.1,0
+North East,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.25,0
+North East,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.5,1
+North East,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.75,3
+North East,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.9,13
+North East,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.975,45
+North West,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.025,0
+North West,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.1,0
+North West,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.25,0
+North West,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.5,0
+North West,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.75,2
+North West,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.9,12
+North West,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.975,44
+Ontario,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.025,0
+Ontario,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.1,13
+Ontario,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.25,23
+Ontario,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.5,25
+Ontario,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.75,27
+Ontario,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.9,37
+Ontario,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.975,69
+Toronto,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.025,0
+Toronto,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.1,0
+Toronto,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.25,5
+Toronto,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.5,7
+Toronto,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.75,9
+Toronto,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.9,19
+Toronto,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.975,51
+West,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.025,0
+West,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.1,0
+West,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.25,0
+West,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.5,2
+West,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.75,4
+West,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.9,14
+West,2026-12-12,2026-12-26,wk inc rsv hosp,2,quantile,0.975,46
+Central,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.025,0
+Central,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.1,0
+Central,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.25,6
+Central,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.5,9
+Central,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.75,12
+Central,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.9,26
+Central,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.975,67
+East,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.025,0
+East,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.1,0
+East,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.25,3
+East,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.5,6
+East,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.75,9
+East,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.9,23
+East,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.975,64
+North East,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.025,0
+North East,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.1,0
+North East,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.25,0
+North East,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.5,1
+North East,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.75,4
+North East,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.9,18
+North East,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.975,59
+North West,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.025,0
+North West,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.1,0
+North West,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.25,0
+North West,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.5,0
+North West,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.75,3
+North West,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.9,17
+North West,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.975,58
+Ontario,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.025,0
+Ontario,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.1,8
+Ontario,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.25,22
+Ontario,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.5,25
+Ontario,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.75,28
+Ontario,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.9,42
+Ontario,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.975,83
+Toronto,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.025,0
+Toronto,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.1,0
+Toronto,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.25,4
+Toronto,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.5,7
+Toronto,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.75,10
+Toronto,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.9,24
+Toronto,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.975,65
+West,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.025,0
+West,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.1,0
+West,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.25,0
+West,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.5,2
+West,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.75,5
+West,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.9,19
+West,2026-12-12,2027-01-02,wk inc rsv hosp,3,quantile,0.975,60
+Central,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.025,20
+Central,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.1,55
+Central,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.25,62
+Central,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.5,64
+Central,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.75,66
+Central,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.9,73
+Central,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.975,108
+East,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.025,6
+East,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.1,41
+East,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.25,48
+East,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.5,50
+East,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.75,52
+East,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.9,59
+East,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.975,94
+North East,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.025,0
+North East,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.1,4
+North East,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.25,11
+North East,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.5,13
+North East,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.75,15
+North East,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.9,22
+North East,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.975,57
+North West,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.025,0
+North West,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.1,0
+North West,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.25,0
+North West,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.5,2
+North West,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.75,4
+North West,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.9,11
+North West,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.975,46
+Ontario,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.025,225
+Ontario,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.1,260
+Ontario,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.25,267
+Ontario,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.5,269
+Ontario,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.75,271
+Ontario,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.9,278
+Ontario,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.975,313
+Toronto,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.025,33
+Toronto,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.1,68
+Toronto,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.25,75
+Toronto,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.5,77
+Toronto,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.75,79
+Toronto,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.9,86
+Toronto,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.975,121
+West,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.025,22
+West,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.1,57
+West,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.25,64
+West,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.5,66
+West,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.75,68
+West,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.9,75
+West,2026-12-12,2026-12-12,wk inc flu hosp,0,quantile,0.975,110
+Central,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.025,0
+Central,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.1,46
+Central,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.25,61
+Central,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.5,64
+Central,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.75,67
+Central,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.9,82
+Central,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.975,152
+East,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.025,0
+East,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.1,32
+East,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.25,47
+East,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.5,50
+East,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.75,53
+East,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.9,68
+East,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.975,138
+North East,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.025,0
+North East,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.1,0
+North East,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.25,10
+North East,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.5,13
+North East,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.75,16
+North East,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.9,31
+North East,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.975,101
+North West,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.025,0
+North West,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.1,0
+North West,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.25,0
+North West,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.5,2
+North West,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.75,5
+North West,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.9,20
+North West,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.975,90
+Ontario,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.025,181
+Ontario,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.1,251
+Ontario,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.25,266
+Ontario,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.5,269
+Ontario,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.75,272
+Ontario,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.9,287
+Ontario,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.975,357
+Toronto,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.025,0
+Toronto,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.1,59
+Toronto,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.25,74
+Toronto,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.5,77
+Toronto,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.75,80
+Toronto,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.9,95
+Toronto,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.975,165
+West,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.025,0
+West,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.1,48
+West,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.25,63
+West,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.5,66
+West,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.75,69
+West,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.9,84
+West,2026-12-12,2026-12-19,wk inc flu hosp,1,quantile,0.975,154
+Central,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.025,0
+Central,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.1,37
+Central,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.25,60
+Central,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.5,64
+Central,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.75,68
+Central,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.9,91
+Central,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.975,189
+East,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.025,0
+East,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.1,23
+East,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.25,46
+East,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.5,50
+East,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.75,54
+East,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.9,77
+East,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.975,175
+North East,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.025,0
+North East,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.1,0
+North East,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.25,9
+North East,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.5,13
+North East,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.75,17
+North East,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.9,40
+North East,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.975,138
+North West,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.025,0
+North West,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.1,0
+North West,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.25,0
+North West,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.5,2
+North West,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.75,6
+North West,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.9,29
+North West,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.975,127
+Ontario,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.025,144
+Ontario,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.1,242
+Ontario,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.25,265
+Ontario,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.5,269
+Ontario,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.75,273
+Ontario,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.9,296
+Ontario,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.975,394
+Toronto,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.025,0
+Toronto,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.1,50
+Toronto,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.25,73
+Toronto,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.5,77
+Toronto,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.75,81
+Toronto,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.9,104
+Toronto,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.975,202
+West,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.025,0
+West,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.1,39
+West,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.25,62
+West,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.5,66
+West,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.75,70
+West,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.9,93
+West,2026-12-12,2026-12-26,wk inc flu hosp,2,quantile,0.975,191
+Central,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.025,0
+Central,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.1,28
+Central,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.25,59
+Central,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.5,64
+Central,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.75,69
+Central,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.9,100
+Central,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.975,218
+East,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.025,0
+East,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.1,14
+East,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.25,45
+East,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.5,50
+East,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.75,55
+East,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.9,86
+East,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.975,204
+North East,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.025,0
+North East,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.1,0
+North East,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.25,8
+North East,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.5,13
+North East,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.75,18
+North East,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.9,49
+North East,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.975,167
+North West,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.025,0
+North West,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.1,0
+North West,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.25,0
+North West,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.5,2
+North West,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.75,7
+North West,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.9,38
+North West,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.975,156
+Ontario,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.025,115
+Ontario,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.1,233
+Ontario,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.25,264
+Ontario,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.5,269
+Ontario,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.75,274
+Ontario,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.9,305
+Ontario,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.975,423
+Toronto,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.025,0
+Toronto,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.1,41
+Toronto,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.25,72
+Toronto,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.5,77
+Toronto,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.75,82
+Toronto,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.9,113
+Toronto,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.975,231
+West,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.025,0
+West,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.1,30
+West,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.25,61
+West,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.5,66
+West,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.75,71
+West,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.9,102
+West,2026-12-12,2027-01-02,wk inc flu hosp,3,quantile,0.975,220
