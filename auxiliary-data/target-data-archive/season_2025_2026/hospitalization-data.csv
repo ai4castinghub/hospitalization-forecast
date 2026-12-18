@@ -1,4 +1,116 @@
 time,geo_value,geo_type,covid,flu,rsv
+2026-08-29,Central,OH Region,6,1,0
+2026-08-29,East,OH Region,9,1,0
+2026-08-29,North East,OH Region,0,0,0
+2026-08-29,North West,OH Region,0,0,0
+2026-08-29,Ontario,Province,41,8,1
+2026-08-29,Toronto,OH Region,11,5,1
+2026-08-29,West,OH Region,15,0,0
+2026-08-22,Central,OH Region,8,1,0
+2026-08-22,East,OH Region,10,1,0
+2026-08-22,North East,OH Region,1,0,0
+2026-08-22,North West,OH Region,0,0,0
+2026-08-22,Ontario,Province,38,8,1
+2026-08-22,Toronto,OH Region,9,4,1
+2026-08-22,West,OH Region,9,1,0
+2026-08-15,Central,OH Region,7,2,0
+2026-08-15,East,OH Region,11,0,0
+2026-08-15,North East,OH Region,0,0,0
+2026-08-15,North West,OH Region,0,0,0
+2026-08-15,Ontario,Province,35,10,1
+2026-08-15,Toronto,OH Region,8,4,1
+2026-08-15,West,OH Region,9,4,0
+2026-08-08,Central,OH Region,8,1,0
+2026-08-08,East,OH Region,3,0,0
+2026-08-08,North East,OH Region,0,0,0
+2026-08-08,North West,OH Region,0,0,0
+2026-08-08,Ontario,Province,25,6,1
+2026-08-08,Toronto,OH Region,8,3,1
+2026-08-08,West,OH Region,6,1,0
+2026-08-01,Central,OH Region,6,1,0
+2026-08-01,East,OH Region,4,1,0
+2026-08-01,North East,OH Region,4,0,0
+2026-08-01,North West,OH Region,0,0,0
+2026-08-01,Ontario,Province,28,7,2
+2026-08-01,Toronto,OH Region,10,4,1
+2026-08-01,West,OH Region,6,0,0
+2026-07-25,Central,OH Region,6,0,0
+2026-07-25,East,OH Region,6,1,0
+2026-07-25,North East,OH Region,1,0,1
+2026-07-25,North West,OH Region,0,0,0
+2026-07-25,Ontario,Province,30,8,3
+2026-07-25,Toronto,OH Region,13,5,2
+2026-07-25,West,OH Region,4,2,0
+2026-07-18,Central,OH Region,10,3,0
+2026-07-18,East,OH Region,6,2,0
+2026-07-18,North East,OH Region,0,0,0
+2026-07-18,North West,OH Region,0,0,0
+2026-07-18,Ontario,Province,32,12,1
+2026-07-18,Toronto,OH Region,10,5,1
+2026-07-18,West,OH Region,6,2,0
+2026-07-11,Central,OH Region,8,2,0
+2026-07-11,East,OH Region,3,0,0
+2026-07-11,North East,OH Region,0,0,0
+2026-07-11,North West,OH Region,0,0,0
+2026-07-11,Ontario,Province,27,10,2
+2026-07-11,Toronto,OH Region,7,4,1
+2026-07-11,West,OH Region,8,2,0
+2026-07-04,Central,OH Region,4,2,0
+2026-07-04,East,OH Region,3,0,0
+2026-07-04,North East,OH Region,0,0,0
+2026-07-04,North West,OH Region,0,0,0
+2026-07-04,Ontario,Province,25,11,2
+2026-07-04,Toronto,OH Region,8,6,0
+2026-07-04,West,OH Region,NA,NA,NA
+2026-06-27,Central,OH Region,4,0,0
+2026-06-27,East,OH Region,6,1,0
+2026-06-27,North East,OH Region,0,0,0
+2026-06-27,North West,OH Region,0,0,0
+2026-06-27,Ontario,Province,28,13,2
+2026-06-27,Toronto,OH Region,12,8,0
+2026-06-27,West,OH Region,6,3,0
+2026-06-20,Central,OH Region,6,0,1
+2026-06-20,East,OH Region,7,3,1
+2026-06-20,North East,OH Region,0,0,1
+2026-06-20,North West,OH Region,0,0,0
+2026-06-20,Ontario,Province,37,17,4
+2026-06-20,Toronto,OH Region,16,9,0
+2026-06-20,West,OH Region,7,3,0
+2026-06-13,Central,OH Region,5,3,2
+2026-06-13,East,OH Region,12,4,1
+2026-06-13,North East,OH Region,0,0,3
+2026-06-13,North West,OH Region,1,0,0
+2026-06-13,Ontario,Province,40,19,7
+2026-06-13,Toronto,OH Region,14,9,0
+2026-06-13,West,OH Region,8,3,0
+2026-06-06,Central,OH Region,5,6,4
+2026-06-06,East,OH Region,8,1,1
+2026-06-06,North East,OH Region,1,1,4
+2026-06-06,North West,OH Region,1,0,0
+2026-06-06,Ontario,Province,32,21,12
+2026-06-06,Toronto,OH Region,6,10,1
+2026-06-06,West,OH Region,11,6,1
+2026-05-30,Central,OH Region,6,6,5
+2026-05-30,East,OH Region,9,1,3
+2026-05-30,North East,OH Region,3,0,2
+2026-05-30,North West,OH Region,1,1,1
+2026-05-30,Ontario,Province,37,27,16
+2026-05-30,Toronto,OH Region,6,12,1
+2026-05-30,West,OH Region,12,5,3
+2026-05-23,Central,OH Region,5,7,7
+2026-05-23,East,OH Region,20,4,13
+2026-05-23,North East,OH Region,4,1,2
+2026-05-23,North West,OH Region,1,1,1
+2026-05-23,Ontario,Province,51,36,24
+2026-05-23,Toronto,OH Region,9,14,7
+2026-05-23,West,OH Region,17,9,4
+2026-05-16,Central,OH Region,6,8,10
+2026-05-16,East,OH Region,29,10,13
+2026-05-16,North East,OH Region,12,1,1
+2026-05-16,North West,OH Region,0,4,0
+2026-05-16,Ontario,Province,53,43,33
+2026-05-16,Toronto,OH Region,10,17,11
+2026-05-16,West,OH Region,12,5,3
 2026-05-09,Central,OH Region,11,3,9
 2026-05-09,East,OH Region,17,4,11
 2026-05-09,North East,OH Region,4,1,1

@@ -43,7 +43,7 @@ if (!models_only) {
   message("Wrote: auxiliary-data/concatenated_hospitalization_data.csv")
 }
 
-# concatenate model outputs (robust date parsing, filename-date filter)
+# Concatenate model outputs from every season with robust date parsing.
 
 model_output_dir <- "model-output"
 
@@ -79,33 +79,16 @@ process_model_file <- function(file) {
              target %in% c("peak week inc flu hosp", "peak inc flu hosp"))
 }
 
-# keep only files whose basename starts with a date >= 2025-08-30 ---
-extract_leading_date <- function(paths) {
-  bases <- basename(paths)
-  m <- regexpr("^\\d{4}-\\d{2}-\\d{2}", bases)
-  # Pull the matched date string, or NA if no match
-  ds <- ifelse(m == -1, NA_character_, regmatches(bases, m))
-  ymd(ds)
-}
+model_files <- list.files(model_output_dir, pattern = "\\.csv$", full.names = TRUE, recursive = TRUE)
 
-cutoff_date <- as_date("2025-08-30")
-all_csvs <- list.files(model_output_dir, pattern = "\\.csv$", full.names = TRUE, recursive = TRUE)
-
-if (length(all_csvs) == 0) {
+if (length(model_files) == 0) {
   message("No model CSV files found under: ", model_output_dir)
   all_model_data <- tibble()
 } else {
-  file_dates <- extract_leading_date(all_csvs)
-  keep <- !is.na(file_dates) & file_dates >= cutoff_date
-  model_files <- all_csvs[keep]
-  
-  all_model_data <- if (length(model_files) == 0) {
-    message("No model CSV files on or after ", cutoff_date, " with a leading YYYY-MM-DD in the filename.")
-    tibble()
-  } else {
-    map_dfr(model_files, process_model_file) %>%
-      arrange(model, desc(reference_date), desc(target_end_date))
-  }
+  all_model_data <- map_dfr(model_files, process_model_file) %>%
+    relocate(location, target_end_date, reference_date, target, horizon,
+             output_type, output_type_id, value, model) %>%
+    arrange(model, desc(reference_date), desc(target_end_date))
 }
 
 readr::write_csv(all_model_data, "auxiliary-data/concatenated_model_output.csv")
